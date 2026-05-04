@@ -1,9 +1,19 @@
-.env
-error_log
 
+
+
+/vendor/
+node_modules/
+npm-debug.log
+yarn-error.log
+.env
+.env.backup
+/public/storage
+/storage/*.key
+/public/hot
+/public/build
+/.phpunit.result.cache
+Homestead.json
+Homestead.yaml
 writable/cache/*
 writable/logs/*
 writable/session/*
-
-.git
-node_modules/
